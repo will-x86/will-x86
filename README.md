@@ -1,4 +1,3 @@
-# Me
 I'm a Systems Engineer at Cloudflare working mostly in Rust.<br>I work on [one of the largest webservers](https://blog.cloudflare.com/20-percent-internet-upgrade/) in the world.<br><br>I'm currently learning Ocaml and tinkering with Go. 
 
 --- 
